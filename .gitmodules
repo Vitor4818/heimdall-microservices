@@ -1,0 +1,12 @@
+[submodule "api-gateway"]
+	path = api-gateway
+	url = https://github.com/Vitor4818/api-gateway-heimdall.git
+[submodule "tagrfid-service"]
+	path = tagrfid-service
+	url = https://github.com/Vitor4818/TagRfid-Service.git
+[submodule "user-service"]
+	path = user-service
+	url = https://github.com/Vitor4818/User-Service.git
+[submodule "moto-service"]
+	path = moto-service
+	url = https://github.com/Vitor4818/Moto-Service.git
